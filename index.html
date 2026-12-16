@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intimy Sedução | Moda praia, maiôs e lingerie em Itabuna, BA</title>
+<meta name="description" content="Biquínis, maiôs, saídas de praia, tricô e lingerie em Itabuna, BA. Veja as peças, assista ao provador e consulte preço e tamanhos no WhatsApp. Entrega ou retirada.">
+<meta name="theme-color" content="#f8f0e3">
+<meta property="og:title" content="Intimy Sedução | Moda praia, maiôs e lingerie em Itabuna, BA">
+<meta property="og:description" content="Veja as peças, assista ao provador e consulte preço e tamanhos no WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preload" href="fontes/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ClothingStore","name":"Intimy Sedução",
+ "description":"Loja feminina de moda praia, maiôs, saídas e tricô, lingerie e bem-estar íntimo em Itabuna, BA. Atendimento pelo WhatsApp, com entrega ou retirada.",
+ "telephone":"+55 73 98194-2002","address":{"@type":"PostalAddress","addressLocality":"Itabuna","addressRegion":"BA","addressCountry":"BR"},
+ "sameAs":["https://www.instagram.com/intimyseducao/"]}
+</script>
+</head>
+<body data-pagina="home">
+
+<section class="hero" aria-label="Coleção Verão">
+  <div class="hero-intro">
+    <p class="hero-local">Moda praia e lingerie em Itabuna, BA</p>
+    <p class="hero-apoio">Biquínis, maiôs, saídas e lingerie escolhidos e provados pela Gisele. Arraste, toque na peça e consulte no WhatsApp.</p>
+  </div>
+  <div class="palco-area">
+    <h1 class="titulo-colecao"><span>Coleção</span><span>Verão</span></h1>
+    <div class="palco" id="palco" aria-roledescription="carrossel" aria-label="Peças da Coleção Verão" tabindex="0"></div>
+    <button class="seta esq" id="anterior" aria-label="Peça anterior">‹</button>
+    <button class="seta dir" id="proxima" aria-label="Próxima peça">›</button>
+    <p class="dica" aria-hidden="true">Arraste para ver as peças</p>
+  </div>
+  <div class="hero-info" aria-live="polite">
+    <div class="pontos" id="pontos"></div>
+    <p class="info-cat" id="infoCat"></p>
+    <h2 class="info-nome" id="infoNome"></h2>
+    <p class="sob">Preço e tamanhos sob consulta</p>
+    <div class="acoes">
+      <a class="btn-wa" id="infoWa" href="#" target="_blank" rel="noopener">Consultar no WhatsApp</a>
+      <button class="btn-sec" id="infoAdd" type="button">Adicionar à sacolinha</button>
+    </div>
+  </div>
+</section>
+
+<section class="confianca" aria-label="Por que comprar na Intimy">
+  <ul>
+    <li><img src="imagens/gisele.jpg" alt="Gisele, dona da Intimy Sedução" width="44" height="44" loading="lazy"><span>Loja da Gisele, em Itabuna (BA)</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span>Peças provadas no corpo, em vídeo</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Atendimento direto e discreto no WhatsApp</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v11H3z"/><path d="M9 19v-6h6v6"/></svg><span>Entrega ou retirada em Itabuna</span></li>
+  </ul>
+</section>
+
+<section class="bloco" id="categorias">
+  <h2>Escolha por categoria</h2>
+  <div class="cats" id="cats"></div>
+</section>
+
+<section class="bloco" id="pecas">
+  <h2>Chegou agora</h2>
+  <p class="sub">Toque na peça para ver de perto, ou junte várias na sacolinha e consulte tudo de uma vez.</p>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+  <div class="grade" id="grade"></div>
+</section>
+
+<section class="bloco provador" id="provador">
+  <h2>Provador Intimy</h2>
+  <div class="provador-in">
+    <video id="videoProvador" controls playsinline preload="none" poster="imagens/biquini-cortininha-vinho.jpg"
+      src="videos/provador-biquini-vinho.mp4" aria-label="Provador do Biquíni Cortininha Vinho"></video>
+    <div>
+      <p>Veja a peça no corpo antes de consultar. A Gisele prova e grava para você ver o caimento de verdade.</p>
+      <div class="acoes col">
+        <a class="btn-wa" id="waProvador" href="#" target="_blank" rel="noopener">Consultar esta peça</a>
+        <a class="btn-sec" href="https://www.instagram.com/intimyseducao/" target="_blank" rel="noopener">Mais provadores no @intimyseducao</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco como" id="como-consultar">
+  <h2>Como consultar no WhatsApp</h2>
+  <ol class="passos">
+    <li><span><b>Escolha a peça.</b> Toque nela ou junte várias na sacolinha.</span></li>
+    <li><span><b>Chame no WhatsApp.</b> A mensagem já vai pronta com o nome da peça, é só enviar.</span></li>
+    <li><span><b>A loja te responde</b> com preço, tamanhos e disponibilidade. Sem compromisso.</span></li>
+  </ol>
+  <div class="entrega">
+    <h3>Entrega ou retirada em Itabuna</h3>
+    <p>Você escolhe: receber em casa ou retirar com a loja. Condições e prazos são combinados no WhatsApp, conforme seu endereço. Mora em outra cidade? Pergunte para a gente no WhatsApp.</p>
+  </div>
+</section>
+
+<section class="bloco" id="medidas">
+  <h2>Guia de medidas</h2>
+  <div class="tamanhos" aria-label="Tamanhos"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+  <p>Tamanhos de P a GG. Cada peça tem sua modelagem, então a loja confirma seu tamanho no WhatsApp antes de fechar.</p>
+</section>
+
+<section class="bloco" id="perguntas">
+  <h2>Perguntas frequentes</h2>
+  <div class="faq">
+    <details name="faq"><summary>Por que o preço é sob consulta?</summary><p>Porque o estoque muda rápido e cada peça tem tamanhos diferentes. No WhatsApp você recebe o valor e os tamanhos disponíveis direto da loja.</p></details>
+    <details name="faq"><summary>Tenho vergonha de perguntar. Tudo bem?</summary><p>Claro. Perguntar não obriga a comprar, e a mensagem já vai pronta.</p></details>
+    <details name="faq"><summary>E se não servir?</summary><p>Antes de fechar, a loja confirma o tamanho com você. Troca é combinada no WhatsApp, conforme a peça.</p></details>
+    <details name="faq"><summary>Vocês entregam em Itabuna?</summary><p>Sim, entrega ou retirada. Condições e prazos são combinados no WhatsApp.</p></details>
+    <details name="faq"><summary>Como pago?</summary><p>A forma de pagamento é combinada na conversa com a loja.</p></details>
+    <details name="faq"><summary>A linha de bem-estar íntimo é discreta?</summary><p>Sim. É uma linha +18, com atendimento discreto no WhatsApp.</p></details>
+    <details name="faq"><summary>Como sei quando chega peça nova?</summary><p>Entre na lista VIP ou toque em "Avise-me quando voltar" na peça.</p></details>
+  </div>
+</section>
+
+<section class="gisele" id="gisele">
+  <img src="imagens/gisele.jpg" alt="Gisele, da Intimy Sedução" width="400" height="400" loading="lazy">
+  <div>
+    <h2>Prazer, Gisele</h2>
+    <p>A Intimy Sedução é a loja da Gisele em Itabuna. Ela escolhe cada peça, prova, grava o provador e atende você pessoalmente no WhatsApp.</p>
+    <div class="acoes col">
+      <a class="btn-claro" id="waGisele" href="#" target="_blank" rel="noopener">Falar com a Gisele</a>
+      <a class="btn-linha" href="https://www.instagram.com/intimyseducao/" target="_blank" rel="noopener">Ver o Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="vip" id="vip">
+  <h2>Entre na lista VIP</h2>
+  <p>Receba no WhatsApp as peças novas e as que voltaram. Só novidade, sem spam.</p>
+  <a class="btn-claro" id="waVip" href="#" target="_blank" rel="noopener">Quero entrar na lista VIP</a>
+</section>
+
+<footer class="rodape">
+  <p class="marca-rodape">Intimy Sedução</p>
+  <p>Moda praia, maiôs, saídas e tricô, lingerie e bem-estar íntimo em Itabuna, BA.</p>
+  <p>WhatsApp <a id="waRodape" href="#" target="_blank" rel="noopener">(73) 98194-2002</a> · Instagram <a href="https://www.instagram.com/intimyseducao/" target="_blank" rel="noopener">@intimyseducao</a></p>
+  <p class="miudo">Preço e tamanhos sob consulta. Linha de bem-estar íntimo para maiores de 18 anos.</p>
+</footer>
+
+<script src="js/produtos.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

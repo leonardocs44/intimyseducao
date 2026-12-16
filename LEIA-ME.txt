@@ -1,0 +1,23 @@
+SITE INTIMY SEDUÇÃO — como atualizar
+
+PEÇA NOVA
+1. Coloque a foto na pasta imagens/ (de preferência em pé, 640 px de largura, JPG).
+2. Abra js/produtos.js, copie uma linha de peça e troque nome, categoria e foto.
+3. Quer selo? novidade: true  (ou heroi: true para "Mais procurada").
+4. Peça com modelo e recorte sem fundo pode entrar no carrossel:
+   coloque o recorte .webp em recortes/ e use carrossel: true, recorte: "arquivo.webp".
+
+PEÇA ACABOU
+Apague a linha dela em js/produtos.js (ou troque ativo: true por ativo: false).
+A foto pode ficar na pasta.
+
+BEM-ESTAR ÍNTIMO (+18)
+Sem foto: só nome, categoria "Bem-estar íntimo" e codigo (ex.: "BE-01").
+A mensagem do WhatsApp manda só o código, para proteger a cliente.
+
+PÁGINAS
+index.html (home) · moda-praia.html · maios.html · saidas-e-trico.html · lingerie.html · bem-estar-intimo.html
+Todas leem a mesma lista (js/produtos.js).
+
+Preço e tamanhos: sempre sob consulta. Não existe campo de preço.
+WhatsApp da loja: (73) 98194-2002. Para trocar, mude WHATS no topo de js/site.js.
