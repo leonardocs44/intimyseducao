@@ -50,27 +50,27 @@ const PRODUTOS = [
     combine: ["Saída Curta Drapeada Marrom", "Shorts em Crochê"] },
 
   { nome: "Biquíni Onça Rosa", categoria: "Moda Praia", foto: "biquini-onca-rosa.jpg",
-    recorte: "onca-rosa.webp", carrossel: false, novidade: true, ativo: true,
+    recorte: "onca-rosa.webp", carrossel: true, novidade: true, ativo: true,
     comoVeste: "Oncinha rosa no fundo branco, divertida e feminina. Foto ilustrativa em modelo.",
     combine: ["Saída Curta Drapeada Marrom", "Shorts em Crochê"] },
 
   { nome: "Biquíni Floral Rosa", categoria: "Moda Praia", foto: "biquini-floral-rosa.jpg",
-    recorte: "floral-rosa.webp", carrossel: false, novidade: true, ativo: true,
+    recorte: "floral-rosa.webp", carrossel: true, novidade: true, ativo: true,
     comoVeste: "Floral rosa pink, romântico e bem verão. Foto ilustrativa em modelo.",
     combine: ["Saída Curta Drapeada Marrom", "Shorts em Crochê"] },
 
   { nome: "Biquíni Preto de Amarração", categoria: "Moda Praia", foto: "biquini-preto-amarracao.jpg",
-    recorte: "preto-amarracao.webp", carrossel: false, novidade: true, ativo: true,
+    recorte: "preto-amarracao.webp", carrossel: true, novidade: true, ativo: true,
     comoVeste: "Preto clássico com amarração lateral ajustável. Foto ilustrativa em modelo.",
     combine: ["Saída Curta Drapeada Marrom", "Shorts em Crochê"] },
 
   { nome: "Biquíni Preto Lateral Larga", categoria: "Moda Praia", foto: "biquini-preto-lateral-larga.jpg",
-    recorte: "preto-lateral-larga.webp", carrossel: false, novidade: true, ativo: true,
+    recorte: "preto-lateral-larga.webp", carrossel: true, novidade: true, ativo: true,
     comoVeste: "Preto com lateral larga, conforto e sustentação. Foto ilustrativa em modelo.",
     combine: ["Saída Curta Drapeada Marrom", "Shorts em Crochê"] },
 
   { nome: "Biquíni Brasil Azul e Amarelo", categoria: "Moda Praia", foto: "biquini-brasil.jpg",
-    recorte: "brasil.webp", carrossel: false, novidade: true, ativo: true,
+    recorte: "brasil.webp", carrossel: true, novidade: true, ativo: true,
     comoVeste: "Azul com viés amarelo, espírito brasileiro.",
     combine: ["Saída Curta Drapeada Marrom", "Shorts em Crochê"] },
 
@@ -80,27 +80,27 @@ const PRODUTOS = [
     combine: ["Biquíni Cortininha Azul Royal", "Biquíni Margaridas"] },
 
   { nome: "Biquíni Cortininha Vinho", categoria: "Moda Praia", foto: "biquini-cortininha-vinho.jpg",
-    recorte: "vinho.webp", video: "provador-biquini-vinho.mp4", carrossel: true, heroi: true, novidade: true, ativo: true,
+    recorte: "vinho.webp", video: "provador-biquini-vinho.mp4", carrossel: false, heroi: true, novidade: true, ativo: true,
     comoVeste: "Cortininha clássico com amarração lateral: ajusta no corpo e valoriza o busto.",
     combine: ["Saída Curta Drapeada Marrom", "Saia Longa Transparente com Argola Dourada"] },
 
   { nome: "Maiô Rosa com Amarração Lateral", categoria: "Maiôs", foto: "maio-rosa-amarracao-lateral.jpg",
-    recorte: "maio-rosa.webp", carrossel: true, heroi: true, novidade: true, ativo: true,
+    recorte: "maio-rosa.webp", carrossel: false, heroi: true, novidade: true, ativo: true,
     comoVeste: "Maiô com amarração lateral que marca a cintura e alonga a silhueta.",
     combine: ["Calça em Tricô", "Shorts em Crochê"] },
 
   { nome: "Saída Curta Drapeada Marrom", categoria: "Saídas e Tricô", foto: "saida-curta-drapeada-marrom.jpg",
-    recorte: "saida-marrom.webp", carrossel: true, heroi: true, ativo: true,
+    recorte: "saida-marrom.webp", carrossel: false, heroi: true, ativo: true,
     comoVeste: "Drapeado que cai leve sobre o biquíni, da praia ao almoço.",
     combine: ["Biquíni Cortininha Vinho", "Biquíni Cortininha Floral Laranja"] },
 
   { nome: "Biquíni Vermelho com Saída Transparente", categoria: "Moda Praia", foto: "biquini-vermelho-saida-transparente.jpg",
-    recorte: "vermelho.webp", carrossel: true, ativo: true,
+    recorte: "vermelho.webp", carrossel: false, ativo: true,
     comoVeste: "Conjunto com saída transparente: look completo da areia ao pôr do sol.",
     combine: ["Saia Longa Transparente com Argola Dourada", "Shorts em Crochê"] },
 
   { nome: "Saia Longa Transparente com Argola Dourada", categoria: "Saídas e Tricô", foto: "saia-longa-transparente-argola-dourada.jpg",
-    recorte: "saia-longa.webp", carrossel: true, ativo: true,
+    recorte: "saia-longa.webp", carrossel: false, ativo: true,
     comoVeste: "Transparência elegante com argola dourada na cintura, para usar sobre o biquíni ou o maiô.",
     combine: ["Biquíni Cortininha Vinho", "Maiô Rosa com Amarração Lateral"] },
 
